@@ -49,10 +49,10 @@ The second-stage training takes ~ 17 GB GPU memory, ~ 4 days for 20 epochs on 8 
 we integrated BEVFormer training (you also can use other BEV backbone) into the UniAD code repository in this version.
 ```shell
 # Training
-./tools/uniad_dist_train.sh ./projects/configs/bevformer/bevformer_base.py N_GPUS
+./tools/uniad_dist_train.sh ./projects/configs/bevformer/base_bevformer.py N_GPUS
 
 # Evaluation
-./tools/uniad_dist_train.sh ./projects/configs/bevformer/bevformer_base.py UniAD/ckpts/bevformer_r101_dcn_24ep.pth N_GPUS
+./tools/uniad_dist_eval.sh ./projects/configs/bevformer/base_bevformer.py ./ckpts/bevformer_r101_dcn_24ep.pth N_GPUS
 ```
 
 
