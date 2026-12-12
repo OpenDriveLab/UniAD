@@ -1,10 +1,22 @@
 # Installation
 > Modified from bevformer and mmdetection3d.
 
-**a. Env: Create a conda virtual environment and activate it.**
+**a. Env: Create and activate a Python 3.9 environment.**
+
+UniAD v2.0 pins `pandas==1.2.2`. This release has Linux x86-64 wheels for Python 3.9. On newer Python versions the installer can fall back to a source build.
+
+Create the environment with conda.
+
 ```shell
 conda create -n uniad2.0 python=3.9 -y
 conda activate uniad2.0
+```
+
+With uv, include pip for the remaining steps.
+
+```shell
+uv venv --python 3.9 --seed .uniad
+source .uniad/bin/activate
 ```
 
 **b. Torch: Install PyTorch and torchvision following the [official instructions](https://pytorch.org/).**
